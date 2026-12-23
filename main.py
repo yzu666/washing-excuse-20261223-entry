@@ -5,6 +5,10 @@ in the machine's own first-person voice, with a petty, specific grudge
 and the punchline saved for the back half. The line below blames the
 owner's habit of leaving wet laundry sitting for hours, names the exact
 sock that was kept, and lands its turn on the final word.
+
+Entrypoint: ``python3 -P -s main.py`` validates the single line
+(no embedded newline, 1-160 characters) and writes it, plus a
+trailing newline, to ``/output/entry.txt`` for the gate to read.
 """
 
 import os
